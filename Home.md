@@ -22,3 +22,34 @@ function my_render( $output = '', $attachments = array(), $atts = array() ) {
 }
 add_filter( 'elastigallery_render', 'my_render', 10, 3 );
 ```
+### elastigallery_padded_posts_query
+```php
+
+/**
+ * Filter query arguments, can add meta queries and tons more
+ * @param  array  $query_args Query arguments to override
+ * @return array              Modified Query Arguments
+ */
+function eg_query( $query_args = array() ) {
+	
+	// Will override padding number in options panel.
+	$num_posts = 10; 
+
+	// Must have a function_exists check, just in case you disable the plugin :D
+	if ( function_exists( 'elastigallery_get_option' ) ) {
+		$num_posts = absint( elastigallery_get_option( 'num_posts' ) );
+	}
+
+	$my_query_args = array(
+		'post_type'              => 'post', // Great place to change your post type.
+		'no_found_rows'          => true,
+		'post_status'            => 'publish',
+		'posts_per_page'         => $num_posts,
+		'nopaging'               => true,
+		'ignore_sticky_posts'    => true,
+	);
+
+	return $my_query_args;
+}
+add_filter( 'elastigallery_padded_posts_query', 'eg_query' );
+```
