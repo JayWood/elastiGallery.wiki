@@ -1,5 +1,6 @@
-# elastiGallery Wiki
-This wiki is quite small, and still a W.I.P. so if you really want to contribute, feel free to do so.  Currently there are a few filters available so you can customize the gallery how you see fit.  If you believe there should be another filter, or even an action, let me know and I'll be glad to go over it with you.
+This wiki is quite small, and still a W.I.P. so if you really want to contribute, feel free to do so.
+
+Currently there are a few filters available so you can customize the gallery how you see fit.  If you believe there should be another filter, or even an action, let me know and I'll be glad to go over it with you.
 
 ## Filters
 ### elastigallery_render
