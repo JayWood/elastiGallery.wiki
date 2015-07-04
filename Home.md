@@ -1,6 +1,5 @@
-Welcome to the elastiGallery wiki!
-
-This wiki is quite small, and still a W.I.P. so if you really want to contribute, feel free to do so.
+# elastiGallery Wiki
+This wiki is quite small, and still a W.I.P. so if you really want to contribute, feel free to do so.  Currently there are a few filters available so you can customize the gallery how you see fit.  If you believe there should be another filter, or even an action, let me know and I'll be glad to go over it with you.
 
 ## Filters
 ### elastigallery_render
@@ -24,7 +23,7 @@ add_filter( 'elastigallery_render', 'my_render', 10, 3 );
 ```
 ### elastigallery_padded_posts_query
 ```php
-
+<?php
 /**
  * Filter query arguments, can add meta queries and tons more
  * @param  array  $query_args Query arguments to override
@@ -36,6 +35,7 @@ function eg_query( $query_args = array() ) {
 	$num_posts = 10; 
 
 	// Must have a function_exists check, just in case you disable the plugin :D
+	// If you want to ignore the option, you can remove this conditional statement
 	if ( function_exists( 'elastigallery_get_option' ) ) {
 		$num_posts = absint( elastigallery_get_option( 'num_posts' ) );
 	}
