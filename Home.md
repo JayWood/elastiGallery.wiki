@@ -11,6 +11,7 @@ This wiki is quite small, and still a W.I.P. so if you really want to contribute
  * The $attachments variable is a keyed array of post_id => post_data
  * The $atts variable is exactly what you'd expect, shortcode attributes
  * 
+ * @see Elastigallery::gallery_filter() for an example.
  * @param  string $output      Original HTML output
  * @param  array $attachments  Result from get_posts
  * @param  array $atts         Shortcode attributes
